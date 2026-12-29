@@ -1,0 +1,13 @@
+# Direct notebook dependencies. Resolve in a fresh environment and record working versions.
+jupyterlab
+torch
+torchvision
+dask[dataframe]
+pandas
+pyarrow
+huggingface-hub
+pillow
+scikit-learn
+matplotlib
+tqdm
+numpy
